@@ -1,19 +1,23 @@
 {
-  "version": "v1.5.0",
-  "notes": "MangoBusiness v1.5.0",
-  "pub_date": "2026-11-02T21:57:54Z",
+  "version": "1.5.1",
+  "notes": "MangoBusiness 1.5.1",
+  "pub_date": "2026-12-24T03:02:21Z",
   "platforms": {
-    "darwin-universal": {
-      "url": "https://github.com/YASSINELARHRIB/mangobusiness-releases/releases/latest/download/MangoBusiness-universal.dmg",
-      "signature": ""
+    "darwin-aarch64": {
+      "url": "https://github.com/YASSINELARHRIB/mangobusiness-releases/releases/latest/download/MangoBusiness-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1o0SjNnUElkSllCRVp4VjgySmgxYVVaWnkvcmZyUkFEUy83NkE5K3owZTlWWXIrekk0QVUzYjRleCtRcGJlRnI1eWI2V3FIZUlEMHEraXJBWGRqUk5XblI4aTc4SHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwNTY5CWZpbGU6TWFuZ29CdXNpbmVzcy5hcHAudGFyLmd6ClBHZzhkNHpRVWdlV3FLemZVM080NW9xOTk0M0ZYTWhlblBZQkwvWmNwWENONEFwN0JPaTVWblR5TjNvOHYvTGVmZ0VuRWtkYUdmQmVyTGZnTnRrTERBPT0K"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/YASSINELARHRIB/mangobusiness-releases/releases/latest/download/MangoBusiness-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1o0SjNnUElkSllCRVp4VjgySmgxYVVaWnkvcmZyUkFEUy83NkE5K3owZTlWWXIrekk0QVUzYjRleCtRcGJlRnI1eWI2V3FIZUlEMHEraXJBWGRqUk5XblI4aTc4SHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwNTY5CWZpbGU6TWFuZ29CdXNpbmVzcy5hcHAudGFyLmd6ClBHZzhkNHpRVWdlV3FLemZVM080NW9xOTk0M0ZYTWhlblBZQkwvWmNwWENONEFwN0JPaTVWblR5TjNvOHYvTGVmZ0VuRWtkYUdmQmVyTGZnTnRrTERBPT0K"
     },
     "windows-x86_64": {
       "url": "https://github.com/YASSINELARHRIB/mangobusiness-releases/releases/latest/download/MangoBusiness-Setup.msi",
-      "signature": ""
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1o0SjNnUElkSlljTUxPcDZNMXZoRkN6ZXdqU3phN2FCU0tKUHo5cUIyYjJtQ3pWMWZXWVM4WURzUi9odUNOYnNxbHA0Y1UwRTNJdTI2MTZ3ZGEveFAwMnRjdzJiM1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxMzIxCWZpbGU6TWFuZ29CdXNpbmVzc18xLjUuMV94NjRfZW4tVVMubXNpCkp2dnlNUUswTjl0cmpSWUl4NVdYczlpVFdZcW1mUjVQMlRUZjFwSGRWbFkzV3JYOUJxUkJjaURHSTVZYUhBZG03c3ZQYno2SEcrSGtjdnRuMm14TENnPT0K"
     },
     "linux-x86_64": {
       "url": "https://github.com/YASSINELARHRIB/mangobusiness-releases/releases/latest/download/MangoBusiness.AppImage",
-      "signature": ""
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc1o0SjNnUElkSllKREZhYXllS0Ywd0tMcllGOUozVkdkZHBKNnUyUW13OWNheFBZc2puQ2JEN3lLQ3hhYmRCazBjOVIvL0xFeHJVNTlkajJLc2tIbkV6WUZmait1QkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgwOTAzCWZpbGU6TWFuZ29CdXNpbmVzc18xLjUuMV9hbWQ2NC5BcHBJbWFnZQpuSUljbkdhUDNZK3FIckU2aEkzaGhibEc0NUNRYXlXM2M1NXRudkRkTk92VVNNUFZtMHpodkNnajV6V1dJeU5jdURKQy9jZjYzZTVrZ2ptUjVDY2lCZz09Cg=="
     }
   }
 }
